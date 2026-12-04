@@ -1,2 +1,0 @@
-gmail= "sumakadlenni@gmail.com"
-password= "Suma@2026"
